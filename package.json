@@ -9,6 +9,6 @@
     "migrate": "npm --prefix backend run migrate"
   },
   "engines": {
-    "node": ">=20"
+    "node": "22.x"
   }
 }
