@@ -1,0 +1,14 @@
+{
+  "name": "random-chat-app",
+  "private": true,
+  "description": "Root wrapper so hosts that run npm from the repo root can start the backend.",
+  "scripts": {
+    "build": "npm --prefix backend install",
+    "start": "npm --prefix backend start",
+    "dev": "npm --prefix backend start",
+    "migrate": "npm --prefix backend run migrate"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
